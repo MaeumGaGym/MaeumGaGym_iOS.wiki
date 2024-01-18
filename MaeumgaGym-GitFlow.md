@@ -1,4 +1,4 @@
-# 1. Branch
+# 1. Branch 
 ## GitFlow
 ![image](https://github.com/MaeumgaGym/MaeumGaGym_iOS/assets/102890390/b4e878e6-82e2-4a4b-8d83-9aad6df0429d)
 
@@ -32,7 +32,7 @@ prefix /#issueNumber/ 작업한 view
    - feature/#10-makeShopBanner
    - network/#121-userInformationGet
 
-## Commit
+# 2. Commit
 
 아이콘 | 설명 | 원문
 -- | -- | --
@@ -53,7 +53,7 @@ prefix /#issueNumber/ 작업한 view
 ⏱️ | 버전 관리 | version management
 🐞 | 버그 발생 | bug
 
-## Pull Request
+# 3. Pull Request
 
 Feature [#이슈번호] 작업 설명
 
