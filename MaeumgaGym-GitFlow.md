@@ -1,7 +1,7 @@
 # 1. Branch 
 ## GitFlow
-![image](https://github.com/MaeumgaGym/MaeumGaGym_iOS/assets/102890390/b4e878e6-82e2-4a4b-8d83-9aad6df0429d)
 
+![adsf](https://github.com/MaeumgaGym/MaeumGaGym_iOS/assets/102890390/0a996d86-4737-405a-b1fd-de3b80c1a8b7)
 1. 각자 작업할 브랜치를 develop에서 생성합니다.
 - 작업이 길어질 경우, 1) develop checkout 2) Merge develop into 내 브랜치
 - 내 브랜치에 develop를 main처럼 하신다고 생각해주세요
