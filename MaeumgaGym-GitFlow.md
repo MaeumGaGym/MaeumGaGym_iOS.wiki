@@ -55,26 +55,26 @@ prefix /#issueNumber/ 작업한 view
 
 # 3. Pull Request
 
-Feature [#이슈번호] 작업 설명
+> ### Feature [#이슈번호] 작업 설명
 
-Assignee에는 자기 자신 태그
-Reviewers에 iOS 팀원 태그
-PR 폼 양식 맞춰서 설명 올리기
-스크린샷 필수!
+- Assignee에는 자기 자신 태그
+- Reviewers에 iOS 팀원 태그
+- PR 폼 양식 맞춰서 설명 올리기
+- 스크린샷 필수!
 
-PR Template
+## PR Template
 
 ### 작업 내용
-작업한 내용 쓰기
+- 작업한 내용 쓰기
 
 ### PR Point
-설명이 필요한 코드나 논의가 필요한 부분을 작성합니다.
-코드 넣을 때는 permaLink 사용해보기 
+- 설명이 필요한 코드나 논의가 필요한 부분을 작성합니다.
+- 코드 넣을 때는 permaLink 사용해보기 
 
 ### 스크린샷
-Gif나 스크린샷 필수로 넣어주세요.
+- Gif나 스크린샷 필수로 넣어주세요.
 
 ### 이슈넘버
-issue: #이슈넘버
+- issue: #이슈넘버
 
 
