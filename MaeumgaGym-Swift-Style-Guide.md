@@ -80,16 +80,103 @@ import snpkit
 ``` 
 
 ## 2-3. 생명주기(Life Cycle)
-> 생명주기 메서드는 순서대로 작성되어 있습니다.
+> 생명주기 메서드는 아래와 같게해주세요
+
+viewDidLoad
+     ↓
+viewWillAppear 
+     ↓
+viewDidAppear 
+     ↓
+viewWillDisappear 
+     ↓ 
+viewDidDisappear
+
+## 2-4. 줄바꿈
+> Lint에서 경고를 주겠자만 아래의 형식을 지키면 편합니다
+함수 정의가 최대 길이를 초과하는 경우에는 아래와 같이 줄바꿈합니다.
 
 ``` 
-class MovieRatingViewController: UITableViewController {
+func collectionView(
+  _ collectionView: UICollectionView,
+  cellForItemAt indexPath: IndexPath
+) -> UICollectionViewCell {
+  // doSomething()
+}
+``` 
+``` 
+func animationController(
+  forPresented presented: UIViewController,
+  presenting: UIViewController,
+  source: UIViewController
+) -> UIViewControllerAnimatedTransitioning? {
+  // doSomething()
+}
+``` 
+함수를 호출하는 코드가 최대 길이를 초과하는 경우에는 파라미터 이름을 기준으로 줄바꿈합니다.
+
+```
+let actionSheet = UIActionSheet(
+  title: "정말 계정을 삭제하실 건가요?",
+  delegate: self,
+  cancelButtonTitle: "취소",
+  destructiveButtonTitle: "삭제해주세요"
+)
+``` 
+
+단, 파라미터에 클로저가 2개 이상 존재하는 경우에는 무조건 내려쓰기합니다.
+
+``` 
+UIView.animate(
+  withDuration: 0.25,
+  animations: {
+    // doSomething()
+  },
+  completion: { finished in
+    // doSomething()
+  }
+)
+``` 
+
+ if let 구문이 길 경우에는 줄바꿈하고 한 칸 들여씁니다.
+
+``` 
+if let user = self.veryLongFunctionNameWhichReturnsOptionalUser(),
+   let name = user.veryLongFunctionNameWhichReturnsOptionalName(),
+  user.gender == .female {
   // ...
 }
 ``` 
 
-## 2-4. 줄바꿈
-> 코드가 최대 길이를 초과할 때의 줄바꿈과 들여쓰기에 대한 가이드라인이 명확합니다.
+ guard let 구문이 길 경우에는 줄바꿈하고 한 칸 들여씁니다. else는 guard와 같은 들여쓰기를 적용합니다.
+
+``` 
+guard let user = self.veryLongFunctionNameWhichReturnsOptionalUser(),
+      let name = user.veryLongFunctionNameWhichReturnsOptionalName(),
+      user.gender == .female
+else {
+  return
+}
+``` 
+
+- 빈 줄에는 공백이 포함되지 않도록 합니다.
+- 모든 파일은 빈 줄로 끝나도록 합니다.
+- MARK 구문 위와 아래에는 공백이 필요합니다.
+- extension 전에 줄 바꿈은 하나만.
+
+``` 
+// MARK: Layout
+
+override func layoutSubviews() {
+  // doSomething()
+}
+
+// MARK: Actions
+
+override func menuButtonDidTap() {
+  // doSomething()
+}
+``` 
 
 ## 2-5. self
 > self 사용을 지양하라는 규칙이 있습니다. 이는 가독성을 향상시키는 좋은 습관입니다.
